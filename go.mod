@@ -60,4 +60,4 @@ require (
 	lukechampine.com/blake3 v1.4.1 // indirect
 )
 
-replace github.com/xtls/xray-core => github.com/Parsabrg/Xray-core v0.0.0-20261217083236-02fb4ba9eba0
+replace github.com/xtls/xray-core => github.com/Parsabrg/Xray-core v0.0.0-20261224210755-b2c154351c93

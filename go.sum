@@ -1,5 +1,5 @@
-github.com/Parsabrg/Xray-core v0.0.0-20261217083236-02fb4ba9eba0 h1:juvu4Zh4wBvCVZXZGXA0S+t3ETEpW5dfNpQaqbUm09M=
-github.com/Parsabrg/Xray-core v0.0.0-20261217083236-02fb4ba9eba0/go.mod h1:qOpfp0I7DlfhmEHyiv0OV+6jbalzb41EFGegv0UfzBE=
+github.com/Parsabrg/Xray-core v0.0.0-20261224210755-b2c154351c93 h1:8p1KpIsRwWU8yIkIUcWAtuV3+4SM4NkGCtQmPvEHjRs=
+github.com/Parsabrg/Xray-core v0.0.0-20261224210755-b2c154351c93/go.mod h1:qOpfp0I7DlfhmEHyiv0OV+6jbalzb41EFGegv0UfzBE=
 github.com/apernet/quic-go v0.61.1-0.20260806010916-184d081eef3e h1:5mgtR5gwIgBKMiGI1QdXldZZ+SNor06Nbu1wCBulQBg=
 github.com/apernet/quic-go v0.61.1-0.20260806010916-184d081eef3e/go.mod h1:x7qxEvX6MCVtDuBKHj3E+88+BtrbEMuAL5qGUKItjW8=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
